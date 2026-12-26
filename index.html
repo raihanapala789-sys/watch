@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAREN — Minimalist Mechanical Watches</title>
+  <meta name="description" content="Maren crafts quiet, enduring mechanical watches engineered in Switzerland and designed with restraint." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Maren home">MAREN</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#collection">Collection</a>
+        <a href="#craft">Craft</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="bag-btn" id="openBagBtn" aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-watch.jpg" alt="Maren minimalist mechanical watch resting on dark slate stone" />
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light">Copenhagen &middot; Geneva</p>
+        <h1>Time, <em>distilled.</em></h1>
+        <p class="hero-lead">
+          Quiet mechanical watches shaped by architectural restraint, Swiss automatic movements, and materials meant to age with you.
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-light">Explore Collection</a>
+          <a href="#craft" class="btn btn-ghost-light">Our Craft</a>
+        </div>
+      </div>
+      <a href="#collection" class="scroll-cue" aria-label="Scroll to collection">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights" aria-label="Key assurances">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="highlight-title">Swiss Automatic</span>
+          <span class="highlight-sub">Sellita SW200-1 &amp; SW261</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-title">Sapphire Crystal</span>
+          <span class="highlight-sub">Anti-reflective domed glass</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-title">5-Year Warranty</span>
+          <span class="highlight-sub">Complimentary service check</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-title">Global Shipping</span>
+          <span class="highlight-sub">Insured express delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="section collection" id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Core Series</p>
+            <h2>The Collection</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter watches">
+            <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-filter="dress" role="tab" aria-selected="false">Dress</button>
+            <button class="filter-tab" data-filter="steel" role="tab" aria-selected="false">Steel</button>
+            <button class="filter-tab" data-filter="dark" role="tab" aria-selected="false">Obsidian</button>
+          </div>
+        </div>
+
+        <div class="watch-grid" id="watchGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section class="section craft" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-media reveal">
+          <img src="assets/craft-movement.jpg" alt="Close-up of Maren mechanical watch movement gears and balance wheel" />
+        </div>
+        <div class="craft-copy reveal">
+          <p class="eyebrow">Horology</p>
+          <h2>Built to be kept, not replaced.</h2>
+          <p>
+            Beneath every Maren dial beats a regulated Swiss automatic caliber, visible through an open sapphire caseback. We skip passing trends and oversized cases in favor of balanced proportions—38 to 40mm silhouettes that slip easily beneath a cuff.
+          </p>
+          <p>
+            Each case is milled from brushed 316L surgical steel, hand-assembled in small batches, and pressure-tested for everyday durability.
+          </p>
+          <div class="metrics">
+            <div class="metric">
+              <span class="metric-value">42<small>h</small></span>
+              <span class="metric-label">Power reserve</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">5<small>ATM</small></span>
+              <span class="metric-label">Water resistance</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">316L</span>
+              <span class="metric-label">Brushed steel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Band -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container philosophy-inner reveal">
+        <p class="eyebrow eyebrow-light">Philosophy</p>
+        <blockquote>
+          &ldquo;Good design leaves room for stillness. A watch should mark the hours without demanding your attention.&rdquo;
+        </blockquote>
+        <span class="quote-attr">&mdash; Henrik Lind, Founder &amp; Designer</span>
+      </div>
+    </section>
+
+    <!-- Newsletter / Contact Section -->
+    <section class="section newsletter" id="contact">
+      <div class="container newsletter-inner reveal">
+        <p class="eyebrow">Private Dispatch</p>
+        <h2>Quiet releases, once a season.</h2>
+        <p>Join our list for early access to small-batch numbered editions and studio notes.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="you@example.com"
+            required
+          />
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </form>
+        <p class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">MAREN</a>
+        <p>Independent mechanical watches designed in Copenhagen and assembled in Switzerland.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="#collection">Collection</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#philosophy">Philosophy</a>
+      </div>
+      <div class="footer-col">
+        <h3>Client Care</h3>
+        <a href="#contact">Shipping &amp; Returns</a>
+        <a href="#contact">5-Year Warranty</a>
+        <a href="#contact">Servicing</a>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="mailto:studio@marenwatches.com">studio@marenwatches.com</a>
+        <span>Bredgade 42, Copenhagen</span>
+        <span>Mon&ndash;Fri, 09:00&ndash;17:00 CET</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Maren Horology. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-close modal-close" id="closeModalBtn" aria-label="Close details">&times;</button>
+      <div class="modal-layout" id="modalContent">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Shopping Bag -->
+  <div class="drawer-backdrop" id="bagBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Your Bag</h2>
+      <button class="icon-close" id="closeBagBtn" aria-label="Close shopping bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagItems">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="drawer-footer" id="bagFooter">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="bagSubtotal">$0</strong>
+      </div>
+      <p class="shipping-note">Complimentary insured shipping included.</p>
+      <button class="btn btn-dark btn-full" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
